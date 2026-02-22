@@ -18,7 +18,9 @@ const handleSubmit = async () => {
 </script>
 
 <template>
-    <div class="block absolute p-2 md:p-4 md:w-2/3 lg:w-1/2 w-[90%] rounded-sm bg-black/20">
+    <div
+        class="block absolute p-2 md:p-4 md:w-2/3 lg:w-1/2 w-[90%] rounded-sm bg-black/20"
+    >
         <form
             @submit.prevent="handleSubmit"
             class="flex flex-col gap-y-1 leading-tight text-[0.9em]"
