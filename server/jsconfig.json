@@ -1,0 +1,22 @@
+{
+    "compilerOptions": {
+        "target": "esnext",
+        "module": "nodenext",
+        "moduleResolution": "nodenext",
+        "checkJs": false,
+        "experimentalDecorators": true,
+        "paths": {
+            "#config/*": ["./src/config/*"],
+            "#controllers/*": ["./src/controllers/*"],
+            "#database/*": ["./src/database/*"],
+            "#handlers/*": ["./src/handlers/*"],
+            "#models/*": ["./src/models/*"],
+            "#plugins/*": ["./src/plugins/*"],
+            "#routing/*": ["./src/routing/*"],
+            "#utils/*": ["./src/utils/*"],
+            "#src/*": ["./src/*"]
+        }
+    },
+    "include": ["src/**/*"],
+    "exclude": ["node_modules", "dist", "build", "out"]
+}
