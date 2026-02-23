@@ -1,6 +1,10 @@
 function createShutdownHandler(fastify) {
     let alreadyCalled = false;
 
+    function setTimerForShutdown(callback) {
+        return setTimeout(callback, 8_000).unref();
+    }
+
     /**
      * Напоминание самому себе:
      * Чаще используй замыкания, они бывают весьма полезны;
@@ -30,10 +34,6 @@ function createShutdownHandler(fastify) {
                 process.exit();
             });
     };
-}
-
-function setTimerForShutdown(callback) {
-    return setTimeout(callback, 8_000).unref();
 }
 
 export default createShutdownHandler;

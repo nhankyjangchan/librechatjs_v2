@@ -1,16 +1,22 @@
 const serverOptions = {
-    connectionTimeout: 120_000,
-    keepAliveTimeout: 10_000,
-    requestTimeout: 60_000,
+    connectionTimeout: 4_000,
+    keepAliveTimeout: 48_000,
+    forceCloseConnections: 'idle',
+    maxRequestsPerSocket: 512,
+    requestTimeout: 44_000,
     bodyLimit: 1_048_576,
-    disableRequestLogging: false,
-    exposeHeadRoutes: false,
+    onProtoPoisoning: 'error',
+    onConstructorPoisoning: 'error',
     logger: {
         transport: {
             target: '@fastify/one-line-logger'
         }
     },
+    disableRequestLogging: false,
     requestIdHeader: false,
+    pluginTimeout: 4_000,
+    exposeHeadRoutes: false,
+    return503OnClosing: true,
     allowErrorHandlerOverride: false
 };
 
